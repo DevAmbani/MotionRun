@@ -1,5 +1,11 @@
 # Subway Surfers Pose Detection 🏃‍♂️🎮
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=FzbV1yiBkpk&t=43s">
+    <img src="media/demo.gif" alt="Subway Surfers pose-controlled gameplay demo" width="360"/>
+  </a>
+</p>
+
 Play Subway Surfers using your body! This project uses **MediaPipe Pose Detection** and **OpenCV** to track your body movements through a webcam and translate them into in-game controls.
 
 ## How It Works
@@ -21,12 +27,6 @@ Your webcam captures your body pose in real-time, and the application maps physi
 3. **Vertical Posture** — Shoulder Y-coordinates are compared against a calibrated midpoint to detect jumping, crouching, or standing
 4. **Hand Status** — Euclidean distance between wrists determines if hands are joined (used to start/resume the game)
 5. **Keyboard Simulation** — `pyautogui` sends the corresponding key presses to the game
-
-## Demo
-
-<p align="center">
-  <img src="media/sample.jpg" alt="Pose Detection Sample" width="500"/>
-</p>
 
 ## Requirements
 

@@ -6,12 +6,12 @@ Play Subway Surfers using your body! This project uses **MediaPipe Pose Detectio
 
 Your webcam captures your body pose in real-time, and the application maps physical movements to keyboard inputs:
 
-| Movement | Game Action |
-|---|---|
-| Move body **left** | Swipe Left |
-| Move body **right** | Swipe Right |
-| **Jump** | Swipe Up |
-| **Crouch** | Swipe Down |
+| Movement            | Game Action         |
+| ------------------- | ------------------- |
+| Move body **left**  | Swipe Left          |
+| Move body **right** | Swipe Right         |
+| **Jump**            | Swipe Up            |
+| **Crouch**          | Swipe Down          |
 | **Join both hands** | Start / Resume Game |
 
 ### Pose Detection Pipeline

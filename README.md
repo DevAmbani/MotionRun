@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=FzbV1yiBkpk&t=43s">
-    <img src="media/demo.gif" alt="Subway Surfers pose-controlled gameplay demo" width="360"/>
+    <img src="media/demo.gif" alt="Subway Surfers pose-controlled gameplay demo" width="480"/>
   </a>
 </p>
 

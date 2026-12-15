@@ -6,7 +6,12 @@
 
 <p align="center"><strong>Move your body. Play browser games.</strong></p>
 
-<p align="center"><small>Creative Computer Vision Award · Northwestern</small></p>
+<p align="center">
+  <a href="media/northwestern-cv-award.svg">
+    <img src="media/northwestern-cv-award.svg" alt="MotionRun Creative Computer Vision Award from Northwestern" width="180"/>
+  </a><br/>
+  <small>Creative Computer Vision Award · Northwestern</small>
+</p>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=FzbV1yiBkpk&t=43s">

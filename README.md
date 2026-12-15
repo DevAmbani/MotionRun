@@ -1,31 +1,18 @@
-# MotionRun
-
-<p align="center">
-  <img src="media/motionrun.svg" alt="MotionRun" width="344"/>
-</p>
-
-<p align="center"><strong>Move your body. Play browser games.</strong></p>
+<h1 align="center"><img src="media/motionrun-logo.svg" alt="MotionRun" width="560"/></h1>
 
 <p align="center">
   <a href="media/northwestern-cv-award.svg">
-    <img src="media/northwestern-cv-award.svg" alt="MotionRun Creative Computer Vision Award from Northwestern" width="180"/>
-  </a><br/>
-  <small>Creative Computer Vision Award · Northwestern</small>
+    <img src="media/northwestern-cv-award.svg" alt="Creative Computer Vision Award from Northwestern" width="180"/>
+  </a>
 </p>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=FzbV1yiBkpk&t=43s">
-    <img src="media/demo.gif" alt="Subway Surfers pose-controlled gameplay demo" width="640"/>
+    <img src="media/demo.gif" alt="Subway Surfers pose-controlled gameplay demo" width="900"/>
   </a>
 </p>
 
-MotionRun is an open-source project exploring a more physical way to play browser games. It uses **MediaPipe Pose Detection** and **OpenCV** to track body movements through a webcam and translate them into in-game controls.
-
-The current demo controls **Subway Surfers** with body movement. The long-term goal is to support more people's favorite browser games and make it easy for the community to contribute new game integrations and movement controls. MotionRun is at an early stage, and broader game support is a future direction.
-
-## The Vision
-
-Make browser games an invitation to move. MotionRun aims to grow from this first pose-controlled game into an open-source project where contributors can bring movement-based play to more games. Contributions and ideas for new games, controls, and improvements are welcome.
+MotionRun is an open-source project that turns webcam-tracked body movement into browser-game controls. The current demo works with **Subway Surfers**; the goal is to bring movement-based play to more favorite browser games through community contributions.
 
 ## How It Works
 

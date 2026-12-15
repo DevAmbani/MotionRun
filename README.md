@@ -6,9 +6,11 @@
 
 <p align="center"><strong>Move your body. Play browser games.</strong></p>
 
+<p align="center"><small>Creative Computer Vision Award · Northwestern</small></p>
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=FzbV1yiBkpk&t=43s">
-    <img src="media/demo.gif" alt="Subway Surfers pose-controlled gameplay demo" width="480"/>
+    <img src="media/demo.gif" alt="Subway Surfers pose-controlled gameplay demo" width="640"/>
   </a>
 </p>
 
@@ -19,12 +21,6 @@ The current demo controls **Subway Surfers** with body movement. The long-term g
 ## The Vision
 
 Make browser games an invitation to move. MotionRun aims to grow from this first pose-controlled game into an open-source project where contributors can bring movement-based play to more games. Contributions and ideas for new games, controls, and improvements are welcome.
-
-## Recognition
-
-<p align="center">
-  <img src="media/northwestern-cv-award.svg" alt="MotionRun received the Creative Computer Vision Award at Northwestern" width="480"/>
-</p>
 
 ## How It Works
 

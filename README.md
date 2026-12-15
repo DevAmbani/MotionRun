@@ -1,4 +1,10 @@
-# Subway Surfers Pose Detection 🏃‍♂️🎮
+# MotionRun
+
+<p align="center">
+  <img src="media/motionrun.svg" alt="MotionRun" width="344"/>
+</p>
+
+<p align="center"><strong>Move your body. Play browser games.</strong></p>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=FzbV1yiBkpk&t=43s">
@@ -6,7 +12,19 @@
   </a>
 </p>
 
-Play Subway Surfers using your body! This project uses **MediaPipe Pose Detection** and **OpenCV** to track your body movements through a webcam and translate them into in-game controls.
+MotionRun is an open-source project exploring a more physical way to play browser games. It uses **MediaPipe Pose Detection** and **OpenCV** to track body movements through a webcam and translate them into in-game controls.
+
+The current demo controls **Subway Surfers** with body movement. The long-term goal is to support more people's favorite browser games and make it easy for the community to contribute new game integrations and movement controls. MotionRun is at an early stage, and broader game support is a future direction.
+
+## The Vision
+
+Make browser games an invitation to move. MotionRun aims to grow from this first pose-controlled game into an open-source project where contributors can bring movement-based play to more games. Contributions and ideas for new games, controls, and improvements are welcome.
+
+## Recognition
+
+<p align="center">
+  <img src="media/northwestern-cv-award.svg" alt="MotionRun received the Creative Computer Vision Award at Northwestern" width="480"/>
+</p>
 
 ## How It Works
 

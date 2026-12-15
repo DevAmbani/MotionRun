@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 812" role="img" aria-labelledby="title description">
+  <title id="title">MotionRun Creative Computer Vision Award</title>
+  <desc id="description">Award recognizing MotionRun for Creative Computer Vision at Northwestern.</desc>
+  <rect width="768" height="812" rx="48" fill="#fff" stroke="#e1e5e9" stroke-width="2"/>
+  <g stroke-linecap="square" stroke-width="17">
+    <path d="M91 186 119 121" stroke="#4fafa1"/>
+    <path d="m117 185 29-65" stroke="#22826b"/>
+    <path d="m143 184 29-65" stroke="#104d41"/>
+  </g>
+  <text x="201" y="180" fill="#18202b" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="700" letter-spacing="-5">MotionRun</text>
+  <path d="M75 268h619" stroke="#dfe3e8" stroke-width="4"/>
+  <g fill="none" stroke="#a77a36" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <path d="M263 425c-37-4-62-23-80-57m322 57c37-4 62-23 80-57"/>
+  </g>
+  <g fill="#a77a36">
+    <ellipse cx="190" cy="374" rx="6" ry="15" transform="rotate(-35 190 374)"/>
+    <ellipse cx="204" cy="390" rx="6" ry="16" transform="rotate(-54 204 390)"/>
+    <ellipse cx="212" cy="370" rx="6" ry="15" transform="rotate(-15 212 370)"/>
+    <ellipse cx="222" cy="405" rx="6" ry="16" transform="rotate(-58 222 405)"/>
+    <ellipse cx="228" cy="384" rx="6" ry="15" transform="rotate(-22 228 384)"/>
+    <ellipse cx="243" cy="416" rx="6" ry="15" transform="rotate(-65 243 416)"/>
+    <ellipse cx="246" cy="397" rx="6" ry="14" transform="rotate(-30 246 397)"/>
+    <ellipse cx="578" cy="374" rx="6" ry="15" transform="rotate(35 578 374)"/>
+    <ellipse cx="564" cy="390" rx="6" ry="16" transform="rotate(54 564 390)"/>
+    <ellipse cx="556" cy="370" rx="6" ry="15" transform="rotate(15 556 370)"/>
+    <ellipse cx="546" cy="405" rx="6" ry="16" transform="rotate(58 546 405)"/>
+    <ellipse cx="540" cy="384" rx="6" ry="15" transform="rotate(22 540 384)"/>
+    <ellipse cx="525" cy="416" rx="6" ry="15" transform="rotate(65 525 416)"/>
+    <ellipse cx="522" cy="397" rx="6" ry="14" transform="rotate(30 522 397)"/>
+  </g>
+  <text x="384" y="409" text-anchor="middle" fill="#805722" font-family="Arial, Helvetica, sans-serif" font-size="36" letter-spacing="4">AWARD</text>
+  <text x="384" y="523" text-anchor="middle" fill="#18202b" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="-4">Creative</text>
+  <text x="384" y="617" text-anchor="middle" fill="#18202b" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-4">Computer Vision</text>
+  <text x="384" y="728" text-anchor="middle" fill="#586578" font-family="Arial, Helvetica, sans-serif" font-size="54">Northwestern</text>
+</svg>
